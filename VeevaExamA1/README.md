@@ -1,26 +1,25 @@
-Veeva Technical Exam – Core Java & Selenium
+Veeva Technical Exam | Core Java & Selenium Automation
 
-About This Repository
+Overview
 
-This repository contains my practical work for the Veeva Technical Exam.
+This folder contains my hands-on work from the Veeva Technical Exam. I worked on two areas: Core Java programming and Selenium WebDriver automation.
 
-As part of the exam, I worked on two sections: Part A – Core Java and Part B – Selenium Automation.
+My focus was to understand each problem, implement the required logic, execute the programs, and maintain the results with screenshots and screen recordings.
 
-I have maintained my programs along with execution screenshots and screen recordings so that the implementation and output of the exercises can be reviewed.
+The repository is organized into two parts to keep the Java solutions and automation exercises easy to explore.
 
-Exam Sections
+---
 
 Part A – Core Java
 
-In this section, I worked on Java programming problems and practiced applying Java concepts to solve the given requirements.
+This section focuses on solving programming problems using Java and applying object-oriented and collection-based concepts.
 
-Concepts covered:
+Concepts Practiced
 
 - Classes and Objects
-- OOP Concepts
+- Object-Oriented Programming (OOP)
 - Arrays and Strings
-- Collections Framework
-- ArrayList
+- Collections Framework and ArrayList
 - Sorting and Comparators
 - Lambda Expressions
 - Java 8 Features
@@ -28,24 +27,46 @@ Concepts covered:
 
 Program: Contest Leaderboard Ranking
 
-Implemented a program to rank contest participants based on their performance.
+I implemented a leaderboard that ranks contest participants based on their performance.
 
-The ranking criteria are:
+The program uses the following ranking rules:
 
-1. Number of problems solved – higher first.
-2. Penalty time – lower first.
-3. Rating – higher first.
-4. Username – alphabetical order.
+1. Problems Solved: Participants with more solved problems rank higher.
+2. Penalty Time: If the number of solved problems is equal, the participant with lower penalty time ranks higher.
+3. Rating: If both values are equal, the participant with the higher rating ranks higher.
+4. Username: If all previous criteria are equal, usernames are arranged alphabetically.
 
-Technologies: Java, ArrayList, Collections and Lambda Expressions.
+Technologies used: Java, ArrayList, Collections, Comparator and Lambda Expressions.
+
+Execution Screenshots
+
+Java Program – Execution 1
+
+"Java Program 1" (Screenshots/java1.png)
+
+Java Program – Execution 2
+
+"Java Program 2" (Screenshots/java2.png)
+
+---
 
 Part B – Selenium Automation
 
-In this section, I practiced browser automation using Selenium WebDriver with Java.
+In this section, I practiced automating browser interactions using Selenium WebDriver with Java.
 
-Concepts covered:
+I worked with browser elements, alerts, windows and forms to understand how common web application interactions can be automated.
 
-- WebDriver and Browser Handling
+Practical Exercises
+
+Exercise| What I Practiced
+JavaScript Alerts| Handling alerts, reading alert messages, accepting and dismissing them
+Multiple Windows and Tabs| Switching between browser windows using window handles
+Dynamic Form Handling| Locating elements and entering data into form fields
+
+Concepts Practiced
+
+- Selenium WebDriver
+- Browser Launch and Handling
 - Locators and WebElements
 - JavaScript Alerts
 - Multiple Windows and Tabs
@@ -53,41 +74,65 @@ Concepts covered:
 - Form Handling
 - Browser Interactions
 
-Practical exercises:
+Execution Screenshot
 
-- Handling JavaScript alerts.
-- Switching between multiple browser windows.
-- Working with dynamic forms.
-- Interacting with web elements.
+"Selenium Execution" (Screenshots/Selenium.png)
 
-Technologies and Tools
+Practical Screen Recordings
 
-- Java 17
-- IntelliJ IDEA
-- Maven
-- Selenium WebDriver 4.52.0
-- TestNG 7.12.0
-- Google Chrome
-- Git and GitHub
+I have also included recordings of the exercises to show how the automation works during execution.
+
+1. JavaScript Alerts Handling
+
+"▶ Watch Alerts Handling Demo" (Screenshots/Alerts.mp4)
+
+2. Dynamic Form Handling
+
+"▶ Watch Dynamic Form Demo" (Screenshots/form.mp4)
+
+3. Multiple Windows and Tabs
+
+"▶ Watch Window and Tab Switching Demo" (Screenshots/tabswitch.mp4)
+
+---
+
+Technologies & Tools
+
+Technology| Purpose
+Java 17| Programming language
+IntelliJ IDEA| Development environment
+Maven| Project and dependency management
+Selenium WebDriver 4.52.0| Browser automation
+TestNG 7.12.0| Testing framework dependency
+Google Chrome| Browser for automation
+Git & GitHub| Version control and code hosting
+
+---
 
 Project Structure
 
-VeevaExamA1
+VeevaExamA1/
 │
-├── src
-│   └── main
-│       └── java
-│           └── org
-│               └── example
-│                   ├── Part_A
-│                   │   └── ContestLeaderBoard.java
-│                   │
-│                   └── Part_B
-│                       ├── HandleAlerts.java
-│                       ├── MultipleWindowHandling.java
-│                       └── DynamicFormSV.java
+├── src/
+│   └── main/
+│       └── java/
+│           └── org/example/
+│               ├── Part_A/
+│               │   └── PayrollSystem/
+│               │       ├── ContestLeaderBoard/
+│               │       │   └── Main.java
+│               │       ├── Employee.java
+│               │       ├── FullTimeEmployee.java
+│               │       ├── ContractEmployee.java
+│               │       ├── PayrollManager.java
+│               │       └── Main.java
+│               │
+│               └── Part_B/
+│                   ├── HandleAlerts.java
+│                   ├── multipleWindowHandling.java
+│                   └── DynamicFormSV.java
 │
-├── Screenshots
+├── Screenshots/
 │   ├── java1.png
 │   ├── java2.png
 │   ├── Selenium.png
@@ -98,53 +143,27 @@ VeevaExamA1
 ├── pom.xml
 └── README.md
 
-Practical Execution Evidence
+---
 
-I have included screenshots and screen recordings to show the practical implementation and execution of the programs.
+Running the Programs
 
-Part A – Core Java
+1. Clone the repository and open the "VeevaExamA1" folder in IntelliJ IDEA.
+2. Configure JDK 17.
+3. Reload the Maven project and allow dependencies to download.
+4. Open the required Java class.
+5. Run the class using the IntelliJ Run option beside its "main()" method.
+6. For Selenium exercises, ensure Google Chrome is installed.
 
-Java Programming Screenshots
+---
 
-"Java Program 1" (Screenshots/java1.png)
+Learning Outcome
 
-"Java Program 2" (Screenshots/java2.png)
+Working on these exercises helped me strengthen my Java programming fundamentals and gain practical exposure to browser automation.
 
-Part B – Selenium Automation
+I got an opportunity to work with sorting logic, collections, comparators and object-oriented programming in Java. On the automation side, I practiced interacting with browser elements, handling alerts, switching windows and working with forms using Selenium WebDriver.
 
-Selenium Practical Screenshot
+I have kept the source code, screenshots and execution recordings together so that my implementation and learning progress can be reviewed easily.
 
-"Selenium Execution" (Screenshots/Selenium.png)
+---
 
-Screen Recordings
-
-The following recordings demonstrate the practical execution of my Selenium exercises.
-
-1. JavaScript Alerts Handling
-
-"▶ Watch JavaScript Alerts Demo" (Screenshots/Alerts.mp4)
-
-2. Dynamic Form Handling
-
-"▶ Watch Dynamic Form Demo" (Screenshots/form.mp4)
-
-3. Multiple Window and Tab Handling
-
-"▶ Watch Multiple Window and Tab Demo" (Screenshots/tabswitch.mp4)
-
-How to Run
-
-1. Open the project in IntelliJ IDEA.
-2. Make sure JDK 17 is configured.
-3. Reload the Maven project to download the required dependencies.
-4. Navigate to the required Java class.
-5. Click the Run icon beside the "main()" method.
-6. For Selenium programs, make sure Google Chrome is installed and run the required class.
-
-My Experience
-
-This exam gave me an opportunity to practice Core Java programming and Selenium automation through hands-on exercises.
-
-I used Java to solve programming problems and Selenium WebDriver to automate browser operations. I also practiced organizing the code using Maven and maintaining the implementation and execution evidence in GitHub.
-
-This repository serves as a record of my work and learning during the Veeva Technical Exam.
+This folder represents my practical work and learning from the Veeva Technical Exam.
